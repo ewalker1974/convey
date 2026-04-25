@@ -48,7 +48,7 @@ A web application for document management with upload, download, and automatic c
 
 2. Copy the environment file and adjust settings if needed:
    ```bash
-   cp .env.example .env
+   cp env-example .env
    ```
 
 3. Run the install script:
